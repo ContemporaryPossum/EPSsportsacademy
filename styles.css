@@ -1309,3 +1309,14 @@ a.c-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-soft); }
 .intro.is-wet .intro-pct, .intro.is-wet .intro-msg { color: var(--ink); }
 .intro.is-wet .intro-skip { background: rgba(15, 26, 18, .12); color: var(--ink); }
 .intro-bubbles span { background: rgba(255, 255, 255, .55); }
+
+/* Holiday Camp, Careers & Contact pages: no yellow (client request) */
+.c-leaf { --c: #dff0b4; --fg: var(--ink); }
+:is(.page-camp, .page-careers, .page-contact) .page-sub { color: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) .sticker--medal { background: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) .orbit circle[fill="#ffd21f"] { fill: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) .scroll-progress { background: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) :is(.btn-lime, .btn-wa) { --hover: var(--ink); --hover-fg: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) .hour-card.is-feature { background: var(--lime); }
+:is(.page-camp, .page-careers, .page-contact) .activity:nth-child(3) .emoji { background: var(--lime-soft); }
+:is(.page-camp, .page-careers, .page-contact) .promo-badge { background: var(--lime); box-shadow: 0 0 0 10px rgba(166, 209, 59, .22); }
