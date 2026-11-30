@@ -16,7 +16,7 @@ Cloudflare automatically uses `404.html` for missing pages, `_headers` for cachi
 | File | Page |
 |---|---|
 | `index.html` | Home: video panels, CCA / Holiday Camp / Careers cards, our story, achievements, videos, parent interviews |
-| `cca.html` | CCA: Football, Basketball, Swimming, Street Dance, Ballet (ages 3–16) and Multisport (ages 3–6), how to join, CCA for schools, FAQ |
+| `cca.html` | CCA: Football, Basketball, Swimming, Street Dance, Ballet (ages 4–16) and Multisport (ages 3–6), how to join, CCA for schools, FAQ |
 | `holiday-camp.html` | Holiday Camp |
 | `careers.html` | Careers: roles, internship, perks, application form |
 | `contact.html` | Contact details, WhatsApp enquiry form, office map |
@@ -33,11 +33,11 @@ Shared files: `styles.css` (design), `main.js` (animations and interactions), lo
 - **Next holiday camp:** in `holiday-camp.html`, search for `UPDATE EACH SEASON`.
 - **Landing-page video loops:** replace `clip-football.mp4`, `clip-swimming.mp4` or `clip-camp.mp4` with a short silent portrait MP4 (ideally under 2 MB) using the same name.
 - **Intro animation:** plays once per browser session; visitors can skip it.
-- **After editing CSS or JS:** change `?v=3` to `?v=4` in every page's `styles.css` / `main.js` link so returning visitors get the new version.
+- **After editing CSS or JS:** change `?v=4` to `?v=5` in every page's `styles.css` / `main.js` link so returning visitors get the new version.
 
 ## Confirm with the client before launch
 
-- **CCA ages:** the site shows ages 3–16 for every activity and 3–6 for Multisport, as requested. The school proposal PDF lists narrower ranges for some programmes (e.g. Ballet 5–11, Multisport 4–6).
+- **CCA ages:** ages 4–16 for every activity and 3–6 for Multisport, as confirmed by the client.
 - **BabyTalk & MamaPapa Awards 2023 "Winner"** on the home page: confirm EPS won it, or delete the `<article>` marked `CONFIRM WITH CLIENT` in `index.html`.
 - **Holiday Camp venues** (Desa Park City Clubhouse, Fairview International School) are still listed on the Holiday Camp page because its booking links are tied to them.
 - **Phone numbers and office hours** (9:00am – 6:30pm, from Google Maps).

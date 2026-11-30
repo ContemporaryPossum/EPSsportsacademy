@@ -14,7 +14,7 @@
   var WHATSAPP = "60122326372";
 
   /* ---------- Confetti burst (used by the intro and key CTAs) ---------- */
-  var burstColors = ["#a6d13b", "#ffd21f", "#14b4e6", "#ff6a3d", "#2453e0", "#ffffff"];
+  var burstColors = ["#a6d13b", "#ffd21f", "#0f1a12", "#6e9a22", "#e9f5c9", "#ffffff"];
   function burstAt(cx, cy, count, spread) {
     if (reduceMotion || !("animate" in Element.prototype)) return;
     for (var i = 0; i < (count || 22); i++) {
