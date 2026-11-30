@@ -274,15 +274,24 @@
   /* ---------- Reveal on scroll ---------- */
   var revealEls = $$("[data-reveal], [data-split], .scribble, [data-count]");
   if ("IntersectionObserver" in window && !reduceMotion) {
+    // Browsers measure an element hidden by clip-path as 0% visible, so it would never
+    // reveal itself. Clip reveals therefore watch their parent element instead.
+    var watched = new Map();
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-in");
-        if (entry.target.hasAttribute("data-count")) countUp(entry.target);
+        (watched.get(entry.target) || []).forEach(function (el) {
+          el.classList.add("is-in");
+          if (el.hasAttribute("data-count")) countUp(el);
+        });
         io.unobserve(entry.target);
       });
     }, { rootMargin: "0px 0px -12% 0px", threshold: 0.12 });
-    revealEls.forEach(function (el) { io.observe(el); });
+    revealEls.forEach(function (el) {
+      var watch = el.getAttribute("data-reveal") === "clip" && el.parentElement ? el.parentElement : el;
+      if (!watched.has(watch)) { watched.set(watch, []); io.observe(watch); }
+      watched.get(watch).push(el);
+    });
   } else {
     revealEls.forEach(function (el) {
       el.classList.add("is-in");

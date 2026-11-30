@@ -33,7 +33,7 @@ Shared files: `styles.css` (design), `main.js` (animations and interactions), lo
 - **Next holiday camp:** in `holiday-camp.html`, search for `UPDATE EACH SEASON`.
 - **Landing-page video loops:** replace `clip-football.mp4`, `clip-swimming.mp4` or `clip-camp.mp4` with a short silent portrait MP4 (ideally under 2 MB) using the same name.
 - **Intro animation:** plays once per browser session; visitors can skip it.
-- **After editing CSS or JS:** change `?v=6` to `?v=7` in every page's `styles.css` / `main.js` link so returning visitors get the new version.
+- **After editing CSS or JS:** change `?v=7` to `?v=8` in every page's `styles.css` / `main.js` link so returning visitors get the new version.
 
 ## Confirm with the client before launch
 
