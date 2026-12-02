@@ -1,0 +1,14 @@
+{
+  // Cloudflare Worker that serves this folder as a static website (no build step).
+  // worker.js only handles the videos, so they play in Safari.
+  "name": "epssportsacademy",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/*.mp4"]
+  }
+}

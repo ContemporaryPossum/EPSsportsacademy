@@ -24,6 +24,8 @@ Cloudflare automatically uses `404.html` for missing pages, `_headers` for cachi
 
 Shared files: `styles.css` (design), `main.js` (animations and interactions), logos, `.jpg` photos and the three `clip-*.mp4` video loops.
 
+Deploy files: `wrangler.jsonc` and `.assetsignore` (Cloudflare settings) and `worker.js` (serves the videos in parts so they play on iPhone and Safari).
+
 ## Common edits
 
 - **WhatsApp number:** find and replace `60122326372` in all `.html` files and in `main.js`.
